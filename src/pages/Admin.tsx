@@ -1,0 +1,2 @@
+import { ShieldCheck } from 'lucide-react'
+export function Admin(){return <section className="page-heading"><span className="eyebrow">مدیریت سامانه</span><h1>پنل مدیریت</h1><div className="notice panel"><ShieldCheck/><h3>این بخش هنوز محافظت‌شده و فعال نشده است.</h3><p>پنل مدیریت فقط پس از پیاده‌سازی احراز هویت، نقش مدیر و سیاست‌های RLS در سمت سرور فعال خواهد شد. مخفی‌کردن مسیر به‌تنهایی امنیت ایجاد نمی‌کند.</p></div></section>}

@@ -1,0 +1,2 @@
+import { BookOpen } from 'lucide-react'
+export function Library(){return <section className="page-heading"><span className="eyebrow">دانش و مطالعه</span><h1>کتابخانه</h1><p className="muted">منابع مطالعاتی حلقه در این بخش قرار می‌گیرند.</p><div className="empty-state"><BookOpen size={34}/><h3>هنوز منبعی اضافه نشده</h3><p>پس از راه‌اندازی فضای ذخیره‌سازی خصوصی، فایل‌ها اینجا نمایش داده می‌شوند.</p></div></section>}
